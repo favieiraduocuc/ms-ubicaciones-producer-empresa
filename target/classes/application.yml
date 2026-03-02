@@ -1,0 +1,22 @@
+server:
+  port: ${SERVER_PORT:8081}
+
+spring:
+  application:
+    name: ms-ubicaciones-producer
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+      properties:
+        spring.json.add.type.headers: false
+        acks: all
+        retries: 3
+
+empresa:
+  kafka:
+    topic:
+      ubicaciones: ${KAFKA_TOPIC_UBICACIONES:ubicaciones_vehiculos}
+  scheduler:
+    fixed-rate-ms: ${UBICACIONES_FIXED_RATE_MS:1000}

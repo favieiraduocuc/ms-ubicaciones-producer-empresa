@@ -1,0 +1,5 @@
+cl\duoc\empresa\ubicaciones\dto\UbicacionDTO.class
+cl\duoc\empresa\ubicaciones\scheduler\UbicacionScheduler.class
+cl\duoc\empresa\ubicaciones\controller\HealthController.class
+cl\duoc\empresa\ubicaciones\kafka\UbicacionProducer.class
+cl\duoc\empresa\ubicaciones\UbicacionesProducerApplication.class
